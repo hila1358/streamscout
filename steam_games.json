@@ -1847,7 +1847,7 @@
    "twitch_id": "460501",
    "twitch_name": "Return of the Obra Dinn",
    "wishlist": false,
-   "hours_played": 26.8
+   "hours_played": 28.5
   },
   {
    "appid": 674940,
@@ -3425,8 +3425,8 @@
     "Singleplayer",
     "Indie",
     "Colorful",
-    "Point & Click",
     "Word Game",
+    "Point & Click",
     "Atmospheric",
     "Detective",
     "Stylized"
@@ -3443,8 +3443,8 @@
    "steam_tags": [
     "Multiplayer",
     "Survival",
-    "Horror",
     "Underwater",
+    "Horror",
     "Exploration",
     "Co-op",
     "Open World",
