@@ -872,8 +872,8 @@
     "Level Editor",
     "Great Soundtrack",
     "2D",
-    "Precision Platformer",
     "Rhythm",
+    "Precision Platformer",
     "Singleplayer",
     "Platformer",
     "Colorful"
@@ -3204,7 +3204,7 @@
    "twitch_id": "2013539540",
    "twitch_name": "Blue Prince",
    "wishlist": false,
-   "hours_played": 105.1
+   "hours_played": 113.6
   },
   {
    "appid": 1608230,
@@ -3723,7 +3723,7 @@
     "Emotional",
     "Atmospheric",
     "First-Person",
-    "Cute"
+    "Team-Based"
    ],
    "coming_soon": false,
    "twitch_id": "1127413268",
@@ -3865,8 +3865,8 @@
     "Atmospheric",
     "Platformer",
     "Indie",
-    "Emotional",
     "Beautiful",
+    "Emotional",
     "Puzzle",
     "Female Protagonist",
     "Colorful",
