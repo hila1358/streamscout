@@ -1706,16 +1706,16 @@
    "appid": 606150,
    "steam_name": "Moonlighter",
    "steam_tags": [
+    "Shop Keeper",
     "Hack and Slash",
     "Pixel Graphics",
     "Roguelite",
     "Dungeon Crawler",
+    "RPG",
     "Roguelike",
     "Action Roguelike",
     "Management",
-    "RPG",
-    "Action RPG",
-    "Adventure"
+    "Action RPG"
    ],
    "coming_soon": false,
    "twitch_id": "497711",
@@ -3204,7 +3204,7 @@
    "twitch_id": "2013539540",
    "twitch_name": "Blue Prince",
    "wishlist": false,
-   "hours_played": 113.6
+   "hours_played": 116.3
   },
   {
    "appid": 1608230,
@@ -3826,8 +3826,8 @@
     "Visual Novel",
     "Psychological Horror",
     "Choices Matter",
-    "Singleplayer",
     "Dark",
+    "Singleplayer",
     "Hand-drawn"
    ],
    "coming_soon": false,
