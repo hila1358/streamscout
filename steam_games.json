@@ -3204,7 +3204,7 @@
    "twitch_id": "2013539540",
    "twitch_name": "Blue Prince",
    "wishlist": false,
-   "hours_played": 116.3
+   "hours_played": 116.5
   },
   {
    "appid": 1608230,
@@ -3526,8 +3526,8 @@
    "steam_name": "Pony Island 2: Panda Circus",
    "steam_tags": [
     "Puzzle",
-    "Point & Click",
     "Psychological Horror",
+    "Point & Click",
     "First-Person",
     "Surreal",
     "3D",
@@ -3826,8 +3826,8 @@
     "Visual Novel",
     "Psychological Horror",
     "Choices Matter",
-    "Dark",
     "Singleplayer",
+    "Dark",
     "Hand-drawn"
    ],
    "coming_soon": false,
@@ -4652,6 +4652,27 @@
    "coming_soon": false,
    "twitch_id": "1514404776",
    "twitch_name": "Potato Please",
+   "wishlist": true,
+   "hours_played": null
+  },
+  {
+   "appid": 5571450,
+   "steam_name": "The Botanist and the Translator",
+   "steam_tags": [
+    "Exploration",
+    "Puzzle",
+    "Casual",
+    "Rhythm",
+    "Female Protagonist",
+    "2D",
+    "Cute",
+    "Linear",
+    "Adventure",
+    "Cozy"
+   ],
+   "coming_soon": true,
+   "twitch_id": "287601667",
+   "twitch_name": "The Botanist and the Translator",
    "wishlist": true,
    "hours_played": null
   }
