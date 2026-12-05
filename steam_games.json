@@ -1688,8 +1688,8 @@
     "Adventure",
     "Roguelike",
     "Metroidvania",
-    "Action Roguelike",
     "Pixel Graphics",
+    "Action Roguelike",
     "2D",
     "Roguelite",
     "Souls-like",
@@ -2586,8 +2586,8 @@
     "Turn-Based Combat",
     "Story Rich",
     "Sexual Content",
-    "CRPG",
     "Fantasy",
+    "CRPG",
     "Adventure",
     "Romance"
    ],
@@ -3204,7 +3204,7 @@
    "twitch_id": "2013539540",
    "twitch_name": "Blue Prince",
    "wishlist": false,
-   "hours_played": 117.6
+   "hours_played": 118.6
   },
   {
    "appid": 1608230,
@@ -3779,8 +3779,8 @@
    "steam_tags": [
     "Exploration",
     "Horror",
-    "Metroidvania",
     "Survival Horror",
+    "Metroidvania",
     "2.5D",
     "Side Scroller",
     "Action-Adventure",
