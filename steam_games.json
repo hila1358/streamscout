@@ -1232,8 +1232,8 @@
     "RPG",
     "Simulation",
     "Agriculture",
-    "Sandbox",
-    "Crafting"
+    "Crafting",
+    "Sandbox"
    ],
    "coming_soon": false,
    "twitch_id": "490744",
@@ -3927,8 +3927,8 @@
     "Co-op",
     "Adventure",
     "Platformer",
-    "Casual",
     "Multiplayer",
+    "Casual",
     "Online Co-Op",
     "Puzzle Platformer",
     "Funny",
@@ -4667,8 +4667,8 @@
     "2D",
     "Cute",
     "Linear",
-    "Adventure",
-    "Cozy"
+    "Cozy",
+    "Adventure"
    ],
    "coming_soon": true,
    "twitch_id": "287601667",
