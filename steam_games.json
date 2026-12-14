@@ -3736,8 +3736,8 @@
    "steam_name": "Constance",
    "steam_tags": [
     "Metroidvania",
-    "Platformer",
     "2D",
+    "Platformer",
     "Action",
     "Action-Adventure",
     "Indie",
@@ -4347,13 +4347,13 @@
     "RPG",
     "Open World",
     "Dark Fantasy",
-    "Vampires",
     "Action RPG",
     "Adventure",
+    "Vampires",
     "Singleplayer",
     "Third Person",
-    "Story Rich",
-    "Fantasy"
+    "Fantasy",
+    "Story Rich"
    ],
    "coming_soon": false,
    "twitch_id": "1357871551",
