@@ -1232,8 +1232,8 @@
     "RPG",
     "Simulation",
     "Agriculture",
-    "Sandbox",
-    "Crafting"
+    "Crafting",
+    "Sandbox"
    ],
    "coming_soon": false,
    "twitch_id": "490744",
@@ -3905,8 +3905,8 @@
    "steam_tags": [
     "Psychological Horror",
     "Cute",
-    "Story Rich",
     "Sexual Content",
+    "Story Rich",
     "Horror",
     "First-Person",
     "Singleplayer",
@@ -4118,8 +4118,8 @@
     "Online Co-Op",
     "Deckbuilding",
     "Singleplayer",
-    "Multiplayer",
     "Roguelite",
+    "Multiplayer",
     "Third Person",
     "Shooter",
     "Stylized"
