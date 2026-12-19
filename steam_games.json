@@ -1667,8 +1667,8 @@
     "Free to Play",
     "Co-op",
     "Puzzle",
-    "Escape Room",
     "Multiplayer",
+    "Escape Room",
     "Horror",
     "Co-op Campaign",
     "Mystery",
@@ -2709,8 +2709,8 @@
     "Action Roguelike",
     "Roguelite",
     "Hack and Slash",
-    "Mythology",
     "Indie",
+    "Mythology",
     "Action",
     "Roguelike",
     "Singleplayer",
@@ -3597,7 +3597,7 @@
     "Dark",
     "Puzzle",
     "3D",
-    "Third Person"
+    "Online Co-Op"
    ],
    "coming_soon": false,
    "twitch_id": "1840896223",
@@ -3779,8 +3779,8 @@
    "steam_tags": [
     "Exploration",
     "Horror",
-    "Survival Horror",
     "Metroidvania",
+    "Survival Horror",
     "2.5D",
     "Side Scroller",
     "Action-Adventure",
