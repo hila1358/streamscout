@@ -3064,8 +3064,8 @@
    "steam_name": "Viewfinder",
    "steam_tags": [
     "Puzzle Platformer",
-    "First-Person",
     "Puzzle",
+    "First-Person",
     "Singleplayer",
     "Abstract",
     "Surreal",
@@ -3953,8 +3953,8 @@
     "First-Person",
     "Dark",
     "Story Rich",
-    "Singleplayer",
-    "Horror"
+    "Horror",
+    "Singleplayer"
    ],
    "coming_soon": true,
    "twitch_id": "288834598",
